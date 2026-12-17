@@ -1,6 +1,5 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@config "../tailwind.config.ts";
 
 @layer components {
   .orbit-card {
@@ -100,7 +99,7 @@
   }
 
   .orbit-modal {
-    @apply orbit-card-solid my-4 max-h-[calc(100vh-2rem)] w-full max-w-xl overflow-y-auto rounded-3xl border-white/15 bg-[#1d212b] p-6;
+    @apply rounded-2xl border border-white/10 bg-orbit-panel shadow-[0_8px_25px_rgba(0,0,0,0.25)] my-4 max-h-[calc(100vh-2rem)] w-full max-w-xl overflow-y-auto rounded-3xl border-white/15 bg-[#1d212b] p-6;
   }
 }
 
